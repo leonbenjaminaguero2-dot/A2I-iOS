@@ -1,0 +1,31 @@
+
+name: A2I
+
+options:
+  bundleIdPrefix: com.a2i
+  deploymentTarget:
+    iOS: "16.0"
+
+packages:
+  ZIPFoundation:
+    url: https://github.com/weichsel/ZIPFoundation.git
+    from: 0.9.19
+
+targets:
+  A2I:
+    type: application
+    platform: iOS
+    sources:
+      - path: A2I
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.a2i.app
+        PRODUCT_NAME: A2I
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_FILE: A2I/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Manual
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    dependencies:
+      - package: ZIPFoundation
