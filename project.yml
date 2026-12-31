@@ -14,11 +14,13 @@ targets:
   A2I:
     type: application
     platform: iOS
+
     sources:
       - path: A2I
+
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.a2i.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.a2i.converter
         PRODUCT_NAME: A2I
         SWIFT_VERSION: "5.9"
         TARGETED_DEVICE_FAMILY: "1,2"
@@ -26,5 +28,7 @@ targets:
         GENERATE_INFOPLIST_FILE: NO
         CODE_SIGN_STYLE: Manual
         IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
     dependencies:
       - package: ZIPFoundation
